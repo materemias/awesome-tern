@@ -70,7 +70,7 @@
     "status": null
   },
   "Dangerboi/tern-kata": {
-    "pushed": "2026-12-23",
+    "pushed": "2026-12-24",
     "screenshots": {
       "": "https://github.com/Dangerboi/tern-kata/raw/main/docs/images/tern-kata.png"
     },
@@ -115,11 +115,9 @@
     "status": null
   },
   "Emirfs/tern-plugins": {
-    "pushed": "2026-12-23",
+    "pushed": "2026-12-25",
     "screenshots": {
-      "hermes-bridge": "https://github.com/Emirfs/tern-plugins/raw/feat/tern-eklentisi/hermes-bridge/docs/screenshot.webp",
-      "mods": "https://github.com/Emirfs/tern-plugins/raw/feat/tern-eklentisi/mods/docs/screenshot.webp",
-      "omp-usage": "https://github.com/Emirfs/tern-plugins/raw/feat/tern-eklentisi/omp-usage/docs/screenshot.webp"
+      "omp-usage": "https://github.com/Emirfs/tern-plugins/raw/main/omp-usage/docs/screenshot.webp"
     },
     "stars": 3,
     "status": null
@@ -415,7 +413,7 @@
     "screenshots": {
       "": "https://github.com/Seljuke/tern-glab-tui/raw/main/screenshots/merge-request-diff.png"
     },
-    "stars": 2,
+    "stars": 3,
     "status": null
   },
   "Sipty/tern-agent-progress": {
@@ -497,7 +495,7 @@
     "status": "archived"
   },
   "alphastorm/tern-sidepulse": {
-    "pushed": "2026-12-12",
+    "pushed": "2026-12-24",
     "screenshots": {
       "": "https://github.com/alphastorm/tern-sidepulse/raw/main/docs/media/tern-sidepulse-demo.gif"
     },
@@ -580,7 +578,7 @@
     "screenshots": {
       "": "https://github.com/avcton/tern-backdrop/raw/main/docs/images/settings-light.webp"
     },
-    "stars": 1,
+    "stars": 2,
     "status": null
   },
   "azmifarih/tern-model-usage": {
@@ -625,7 +623,7 @@
     "screenshots": {
       "": "https://github.com/bmanturner/tern-agent-scheduler/raw/main/docs/screenshots/manager-light.png"
     },
-    "stars": 25,
+    "stars": 26,
     "status": null
   },
   "bmanturner/tern-rss": {
@@ -657,11 +655,11 @@
     "status": null
   },
   "can1357/oh-my-pi": {
-    "pushed": "2026-12-24",
+    "pushed": "2026-12-25",
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 41904,
+    "stars": 41962,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -710,7 +708,7 @@
     "status": null
   },
   "cronfox/maternix": {
-    "pushed": "2026-12-21",
+    "pushed": "2026-12-24",
     "stars": 1,
     "status": null
   },
@@ -785,7 +783,7 @@
     "status": null
   },
   "duzui300/tern-plugins": {
-    "pushed": "2026-12-21",
+    "pushed": "2026-12-25",
     "stars": 9,
     "status": null
   },
@@ -853,9 +851,9 @@
     "status": null
   },
   "gabrielmoreira/dev-tern-plugin": {
-    "pushed": "2026-12-24",
+    "pushed": "2026-12-25",
     "screenshots": {
-      "": "https://github.com/gabrielmoreira/dev-tern-plugin/raw/main/docs/screenshot.png"
+      "": "https://github.com/gabrielmoreira/dev-tern-plugin/raw/main/docs/jump.gif"
     },
     "stars": 0,
     "status": null
@@ -869,9 +867,9 @@
     "status": null
   },
   "gabrielmoreira/mise-tern-plugin": {
-    "pushed": "2026-11-18",
+    "pushed": "2026-12-25",
     "screenshots": {
-      "": "https://github.com/gabrielmoreira/mise-tern-plugin/raw/main/docs/images/tools.png"
+      "": "https://github.com/gabrielmoreira/mise-tern-plugin/raw/main/docs/images/demo.gif"
     },
     "stars": 0,
     "status": null
@@ -932,7 +930,7 @@
     "screenshots": {
       "": "https://github.com/itsjxck/flightdeck/raw/main/docs/images/mission-now-light.png"
     },
-    "stars": 2,
+    "stars": 3,
     "status": null
   },
   "ivansnow02/tern-acp-fold": {
@@ -1237,7 +1235,7 @@
   },
   "ninthcj/tern-wingman": {
     "pushed": "2026-11-25",
-    "stars": 4,
+    "stars": 5,
     "status": null
   },
   "ocasazza/tern-balatro": {
@@ -1382,7 +1380,7 @@
     "status": null
   },
   "ryankish/tern-worktree-sessions": {
-    "pushed": "2026-12-17",
+    "pushed": "2026-12-24",
     "screenshots": {
       "": "https://github.com/ryankish/tern-worktree-sessions/raw/main/docs/panel.png"
     },
@@ -1458,8 +1456,8 @@
     "status": null
   },
   "skaft-software/octet": {
-    "pushed": "2026-12-23",
-    "stars": 267,
+    "pushed": "2026-12-24",
+    "stars": 268,
     "status": null
   },
   "sneaky-bulgarian/tern-plugins": {
@@ -1472,11 +1470,11 @@
     "status": null
   },
   "spiwar/tern-orchestration": {
-    "pushed": "2026-12-23",
+    "pushed": "2026-12-25",
     "screenshots": {
       "": "https://github.com/spiwar/tern-orchestration/raw/main/docs/screenshots/orchestration-tray.png"
     },
-    "stars": 3,
+    "stars": 4,
     "status": null
   },
   "starkedev/jumpr": {
@@ -1509,7 +1507,7 @@
     "status": null
   },
   "tdortman/dotfiles": {
-    "pushed": "2026-12-23",
+    "pushed": "2026-12-24",
     "stars": 1,
     "status": null
   },
@@ -1540,11 +1538,11 @@
     "status": null
   },
   "thegeneralist01/tern-projects": {
-    "pushed": "2026-12-23",
+    "pushed": "2026-12-24",
     "screenshots": {
       "": "https://github.com/thegeneralist01/tern-projects/raw/main/docs/showcase/open-chats.png"
     },
-    "stars": 63,
+    "stars": 69,
     "status": null
   },
   "theoparis/nix-tern": {
@@ -1659,7 +1657,7 @@
     "status": null
   },
   "yourconscience/tackroom": {
-    "pushed": "2026-12-24",
+    "pushed": "2026-12-25",
     "stars": 13,
     "status": null
   },
