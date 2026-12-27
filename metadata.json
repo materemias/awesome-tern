@@ -70,7 +70,7 @@
     "status": null
   },
   "Dangerboi/tern-kata": {
-    "pushed": "2026-12-26",
+    "pushed": "2026-12-27",
     "screenshots": {
       "": "https://github.com/Dangerboi/tern-kata/raw/main/docs/images/tern-kata.png"
     },
@@ -237,11 +237,11 @@
   },
   "LinhDangDev/agy-omp": {
     "pushed": "2026-12-23",
-    "stars": 2,
+    "stars": 3,
     "status": null
   },
   "LoneExile/tern-remote-open": {
-    "pushed": "2026-11-09",
+    "pushed": "2026-12-27",
     "stars": 7,
     "status": null
   },
@@ -291,7 +291,7 @@
     "status": null
   },
   "Mouriya-Emma/omp-thinking-translator": {
-    "pushed": "2026-12-23",
+    "pushed": "2026-12-26",
     "stars": 2,
     "status": null
   },
@@ -507,7 +507,7 @@
     "screenshots": {
       "": "https://github.com/alt-glitch/hermes-tern/raw/main/docs/images/transcript.png"
     },
-    "stars": 12,
+    "stars": 13,
     "status": null
   },
   "alt-glitch/tern-plugins": {
@@ -655,11 +655,11 @@
     "status": null
   },
   "can1357/oh-my-pi": {
-    "pushed": "2026-12-26",
+    "pushed": "2026-12-27",
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 42012,
+    "stars": 42059,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -783,7 +783,7 @@
     "status": null
   },
   "duzui300/tern-plugins": {
-    "pushed": "2026-12-26",
+    "pushed": "2026-12-27",
     "stars": 9,
     "status": null
   },
@@ -1166,7 +1166,7 @@
     "status": null
   },
   "meisijiya/tern-ports": {
-    "pushed": "2026-12-20",
+    "pushed": "2026-12-26",
     "screenshots": {
       "": "https://github.com/meisijiya/tern-ports/raw/master/docs/ports.png"
     },
@@ -1179,7 +1179,7 @@
     "status": null
   },
   "mmnavarr/overseer": {
-    "pushed": "2026-12-14",
+    "pushed": "2026-12-26",
     "screenshots": {
       "": "https://github.com/mmnavarr/overseer/raw/main/docs/images/tour.png"
     },
@@ -1244,7 +1244,7 @@
     "status": null
   },
   "ohmy-july/tern-agent-quota": {
-    "pushed": "2026-12-18",
+    "pushed": "2026-12-27",
     "screenshots": {
       "": "https://github.com/ohmy-july/tern-agent-quota/raw/main/docs/screenshot.png"
     },
@@ -1299,7 +1299,7 @@
     "status": null
   },
   "plumj-am/nixos": {
-    "pushed": "2026-12-25",
+    "pushed": "2026-12-26",
     "stars": 6,
     "status": null
   },
@@ -1538,11 +1538,11 @@
     "status": null
   },
   "thegeneralist01/tern-projects": {
-    "pushed": "2026-12-24",
+    "pushed": "2026-12-26",
     "screenshots": {
       "": "https://github.com/thegeneralist01/tern-projects/raw/main/docs/showcase/open-chats.png"
     },
-    "stars": 70,
+    "stars": 69,
     "status": null
   },
   "theoparis/nix-tern": {
