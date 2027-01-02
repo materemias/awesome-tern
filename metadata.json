@@ -70,11 +70,11 @@
     "status": null
   },
   "Dangerboi/tern-kata": {
-    "pushed": "2027-01-01",
+    "pushed": "2027-01-02",
     "screenshots": {
       "": "https://github.com/Dangerboi/tern-kata/raw/main/docs/images/tern-kata.png"
     },
-    "stars": 15,
+    "stars": 16,
     "status": null
   },
   "DarkoKuzmanovic/tern-herd": {
@@ -240,7 +240,7 @@
     "screenshots": {
       "": "https://github.com/LinhDangDev/agy-omp/raw/main/docs/screenshots/welcome.png"
     },
-    "stars": 6,
+    "stars": 7,
     "status": null
   },
   "LoneExile/tern-remote-open": {
@@ -267,7 +267,7 @@
     "status": null
   },
   "MaxYuan-max/oh-my-tern": {
-    "pushed": "2026-12-30",
+    "pushed": "2027-01-01",
     "stars": 0,
     "status": null
   },
@@ -577,7 +577,7 @@
     "status": null
   },
   "avcton/tern-backdrop": {
-    "pushed": "2026-12-23",
+    "pushed": "2027-01-01",
     "screenshots": {
       "": "https://github.com/avcton/tern-backdrop/raw/main/docs/images/settings-light.webp"
     },
@@ -649,7 +649,7 @@
   },
   "breathi3552/tern-workspaces": {
     "pushed": "2026-12-23",
-    "stars": 0,
+    "stars": 1,
     "status": null
   },
   "brunoti/tern-plugins": {
@@ -658,11 +658,11 @@
     "status": null
   },
   "can1357/oh-my-pi": {
-    "pushed": "2027-01-01",
+    "pushed": "2027-01-02",
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 42346,
+    "stars": 42394,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -759,7 +759,7 @@
     "screenshots": {
       "": "https://github.com/dbydd/tern-loglens/raw/main/docs/screenshots/pane.png"
     },
-    "stars": 0,
+    "stars": 1,
     "status": null
   },
   "dbydd/tern-obsidian": {
@@ -773,7 +773,7 @@
       "": "https://raw.githubusercontent.com/deLiseLINO/tern-todo/341b91aa29ca420e63a285d29772d490217e2672/shots/tasks-dark.png"
     },
     "stars": 4,
-    "status": null
+    "status": "archived"
   },
   "doyouing/tern-wide-autocomplete": {
     "pushed": "2026-10-23",
@@ -907,7 +907,7 @@
     "screenshots": {
       "": "https://github.com/hastecraft/tern-sysmon/raw/master/docs/screenshot.png"
     },
-    "stars": 0,
+    "stars": 1,
     "status": null
   },
   "hyper-stition/tern-annotate": {
@@ -947,7 +947,7 @@
     "status": null
   },
   "jinhyeok694/omp-tern-korean": {
-    "pushed": "2026-12-31",
+    "pushed": "2027-01-01",
     "stars": 2,
     "status": null
   },
@@ -974,7 +974,7 @@
     "screenshots": {
       "": "https://github.com/joaodutra88/tern-omp-todo/raw/main/assets/readme/demo.gif"
     },
-    "stars": 1,
+    "stars": 2,
     "status": null
   },
   "joaodutra88/tern-omp-usage": {
@@ -1107,7 +1107,7 @@
     "screenshots": {
       "": "https://github.com/materemias/omp-stretch/raw/master/docs/stretch.gif"
     },
-    "stars": 24,
+    "stars": 25,
     "status": null
   },
   "materemias/sterna": {
@@ -1186,7 +1186,7 @@
     "screenshots": {
       "": "https://github.com/mmnavarr/overseer/raw/main/docs/images/tour.png"
     },
-    "stars": 138,
+    "stars": 140,
     "status": null
   },
   "mreishus/tern-plugins": {
@@ -1233,7 +1233,7 @@
     "screenshots": {
       "": "https://github.com/ninthcj/tern-agy-cache/raw/main/assets/preview.png"
     },
-    "stars": 0,
+    "stars": 1,
     "status": null
   },
   "ninthcj/tern-wingman": {
@@ -1302,7 +1302,7 @@
     "status": null
   },
   "plumj-am/nixos": {
-    "pushed": "2026-12-31",
+    "pushed": "2027-01-01",
     "stars": 6,
     "status": null
   },
@@ -1334,7 +1334,7 @@
     "screenshots": {
       "": "https://github.com/rezhajulio/workspaces-sidebar/raw/main/docs/demo.png"
     },
-    "stars": 9,
+    "stars": 10,
     "status": "archived"
   },
   "rico-vz/tern-spotify": {
@@ -1490,7 +1490,7 @@
   },
   "stencil-hq/tern-sdk": {
     "pushed": "2026-12-20",
-    "stars": 175,
+    "stars": 174,
     "status": "archived"
   },
   "taooceros/tern-csv": {
@@ -1510,7 +1510,7 @@
     "status": null
   },
   "tdortman/dotfiles": {
-    "pushed": "2026-12-31",
+    "pushed": "2027-01-01",
     "stars": 1,
     "status": null
   },
